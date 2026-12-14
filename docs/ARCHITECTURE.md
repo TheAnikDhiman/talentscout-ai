@@ -1,5 +1,11 @@
 # Architecture and evidence rules
 
+## React client and local API
+
+React posts a validated request to /api/start. Starlette streams newline-delimited JSON event packets from the synchronous graph iterator, then a result with the brief or pause. The browser never supplies graph state or credentials. A random single-use token references each paused graph. /api/resume consumes it under a lock and passes the stored thread configuration back to LangGraph. A second pause gets a new token. Tokens expire after 30 minutes, with lazy cleanup and a 32-entry limit. Four concurrent execution streams are allowed. Use one local process bound to loopback. This is a private dashboard without public authentication.
+
+Completed reports stay in browser memory, with at most five reports accessible through history. Both interfaces share the same graph and exports. The initial React sample uses the demo provider even if live credentials are present. Changing the mode does not make a live request.
+
 ## Graph
 
 ```mermaid

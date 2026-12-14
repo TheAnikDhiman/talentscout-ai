@@ -1,6 +1,6 @@
 # Verification record
 
-Local run on Windows with Python 3.11.9. **34 tests passed** using offline fixtures, injected model responses and HTTPX MockTransport. Direct dependency pins installed from local wheels. No paid API requests were made. The tests exercise behavior, not model accuracy.
+Local run on Windows with Python 3.11.9. **38 tests passed** using offline fixtures, injected model responses and HTTPX MockTransport. Direct dependency pins installed from local wheels. No paid API requests were made. The tests exercise behavior, not model accuracy.
 
 | Requirement | Implementation | Verification | Result | Remaining limitation |
 |---|---|---|---|---|
@@ -20,7 +20,9 @@ Local run on Windows with Python 3.11.9. **34 tests passed** using offline fixtu
 |Evidence, confidence and outlook|models.Brief and report|Invalid ID rejection, confidence rules and three outlooks|Pass|Heuristic thresholds|
 |Summary, recommendations, notes, JSON and Markdown|report, samples.py|Generate and inspect both fixture runs|Pass offline|Live recommendations unreviewed|
 |Malformed output, failures and injection|graph.ask, providers.messages, evidence|Invalid output, disallowed tool payload and malicious excerpt tests|Pass for controls|No guarantee against semantic manipulation|
-|UI, timeline, evidence and exports|app.py|Streamlit AppTest, metrics and two download controls|Pass|No manual browser layout audit|
+|React dashboard|web.py, frontend/src|Static assets, NDJSON, approval, clarification, token replay rejection, cancellation, validation|Pass offline|Visual layout unverified|
+|Compiled React interactions|frontend/dist|Local DOM harness with demo API packets, clarification, skill drill-down and activity|Pass offline|No real network in harness|
+|Streamlit fallback|app.py|Streamlit AppTest, metrics and two download controls|Pass|No manual browser layout audit|
 |Setup, docs, secrets, CI|README, .gitignore, .github/workflows|Local Ruff, pytest, pip check and ignore check|Pass locally|Hosted CI not run|
 |Two sample runs|samples/demo and samples.py|Clear and paused, history, Markdown and JSON|Synthetic only|Run live capture before claiming live evidence|
 |One-page write-up|docs/WRITEUP.md|Reviewed sections|Draft complete|Personalize before sharing|

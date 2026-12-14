@@ -9,7 +9,7 @@ Gemini proposes related titles and calls a LangChain tool. Python accepts only a
 
 ### Human oversight
 
-An ambiguous request triggers one to three targeted questions. The clarification node calls interrupt before any external search. Streamlit keeps the graph and thread ID in the session. Command resumes that checkpoint with the answer, and interpretation runs again with the history. Two unresolved answers end the run. A second optional interrupt allows the recruiter to approve or cancel the search.
+An ambiguous request triggers one to three targeted questions. The clarification node calls interrupt before any external search. The React dashboard receives a single-use token. The Python server keeps the graph and thread ID in memory. Command resumes that checkpoint with the answer, and interpretation runs again with the history. Two unresolved answers end the run. A second optional interrupt allows the recruiter to approve or cancel the search.
 
 ### Evidence and failure modes
 
