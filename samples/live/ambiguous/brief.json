@@ -657,7 +657,11 @@
     ],
     "source": "Adzuna",
     "model": "gemini-3.5-flash-lite",
-    "postprocessing": "Offline refresh of the original evidence. Updated skill filtering, summary and pay labels. No new search."
+    "postprocessing": "Offline refresh of the original evidence. Updated skill filtering, summary and pay labels. No new search.",
+    "attribution": {
+      "source": "The Adzuna API",
+      "url": "https://www.adzuna.com/"
+    }
   },
   "evidence": [
     {

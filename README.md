@@ -9,12 +9,36 @@
 
 TalentScout AI helps a recruiter decide which skills to emphasize, which employers are hiring and whether enough advertised pay data exists to suggest a salary band. It turns a plain-language request into a market brief with links to supporting job ads.
 
-[Read a live brief](samples/live/ambiguous/brief.md) · [Technical write-up](docs/WRITEUP.md) · [Architecture](docs/ARCHITECTURE.md) · [Evaluation](docs/EVALUATION.md)
+[Bengaluru brief](samples/live/clear/brief.md) · [Austin brief](samples/live/ambiguous/brief.md) · [Technical write-up](docs/WRITEUP.md) · [Architecture](docs/ARCHITECTURE.md) · [Evaluation](docs/EVALUATION.md)
 
-## One search, from question to evidence
+## Two live searches
 
-> **Recruiter** — Engineer in Texas  
-> **Agent** — What type of engineering specialty are you hiring for? Which city in Texas is the position located in?  
+| Role and market | Retrieved | Relevant | Employers | Posted in the last 7 days | Pay disclosed |
+|---|---:|---:|---:|---:|---:|
+| [Data Analyst · Bengaluru](samples/live/clear/brief.md) | 74 | 31 | 26 | 17 | 1 of 31 (3.2%) |
+| [Software Engineer · Austin](samples/live/ambiguous/brief.md) | 50 | 25 | 14 | 25 | 3 of 25 (12%) |
+
+Vacancy and salary data from [The Adzuna API](https://www.adzuna.co.uk/), collected on 14 December 2026. These are samples of advertised demand. Neither run reached the four comparable pay ranges needed for a suggested band.
+
+### Clear request · Bengaluru
+
+The recruiter asked for a Data Analyst in Bengaluru, India. The agent skipped clarification and broadened the search once, from Data Analyst over 30 days to Business Intelligence Analyst over 60 days. Business intelligence appeared in 11 of the 31 retained postings.
+
+<details>
+<summary><strong>View the live dashboard screenshot</strong></summary>
+
+The original dashboard shows the raw extraction. The published brief removes job titles from skills and flags the single reported pay midpoint as insufficient for benchmarking.
+
+![TalentScout AI dashboard for Bengaluru showing 31 relevant ads, 26 employers and 3.2% pay disclosure](docs/dashboard.png)
+
+</details>
+
+### Ambiguous request · Austin
+
+> **Recruiter** — Engineer in Texas
+>
+> **Agent** — What type of engineering specialty are you hiring for? Which city in Texas is the position located in?
+>
 > **Recruiter** — Software Engineer in Austin, open to all seniority levels and work arrangements.
 
 On 14 December 2026, the approved search used **one Adzuna request**. The agent evaluated 50 ads, retained 25 and identified 14 named employers. All 25 retained ads were dated within the previous seven calendar days.
@@ -108,9 +132,9 @@ flowchart TD
 | Data Analyst in Bengaluru | Clear, synthetic | [Brief](samples/demo/clear/brief.md) · [JSON](samples/demo/clear/brief.json) · [History](samples/demo/clear/clarification.json) |
 | Engineer in Texas | Clarification, synthetic | [Brief](samples/demo/ambiguous/brief.md) · [JSON](samples/demo/ambiguous/brief.json) · [History](samples/demo/ambiguous/clarification.json) |
 | Engineer in Texas | Clarification, live | [Brief](samples/live/ambiguous/brief.md) · [JSON](samples/live/ambiguous/brief.json) · [History](samples/live/ambiguous/clarification.json) |
-| Data Analyst in Bengaluru | Clear, live dashboard capture | [Summary](samples/live/clear/brief.md) · [Overview only](samples/live/clear/overview.json) |
+| Data Analyst in Bengaluru | Clear, live | [Brief](samples/live/clear/brief.md) · [JSON](samples/live/clear/brief.json) · [History](samples/live/clear/clarification.json) |
 
-The Bengaluru live export was unavailable. Its summary preserves the visible results without reconstructing individual postings or API counts.
+Both live samples include the final brief, supporting posting IDs, source links, execution events and clarification history. The clear request has an empty history. Description excerpts are omitted from the public copies. See [offline preparation](docs/EVALUATION.md#live-sample-audit) and [Adzuna’s terms](https://developer.adzuna.com/docs/terms_of_service) before reusing the data.
 
 ## Reproduce and maintain
 

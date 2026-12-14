@@ -1,6 +1,6 @@
 # TalentScout AI · LIVE
 
-2026-12-14 · Source · Adzuna
+2026-12-14 · Vacancy and salary data from [The Adzuna API](https://www.adzuna.com/)
 
 The sample contains 25 relevant postings for Software Engineer in Austin, Texas. 25 postings are dated within the last seven calendar days.
 
