@@ -1,0 +1,1111 @@
+{
+  "mode": "LIVE",
+  "request": {
+    "role": "Software Engineer",
+    "location": "Austin, Texas",
+    "country": "us",
+    "seniority": null,
+    "workplace": null,
+    "currency": null,
+    "questions": []
+  },
+  "summary": "The sample contains 25 relevant postings for Software Engineer in Austin, Texas. 25 postings are dated within the last seven calendar days.",
+  "insights": [
+    {
+      "finding": "The sample contains 25 relevant postings for Software Engineer in Austin, Texas.",
+      "confidence": "Medium",
+      "ids": [
+        "6003322343",
+        "6002985313",
+        "6002820494",
+        "6002718685",
+        "6002718639",
+        "6002718616",
+        "6002718582",
+        "6002718465",
+        "6002718407",
+        "6002709254",
+        "6002709246",
+        "6002709028",
+        "6002708715",
+        "6002708624",
+        "6002708042",
+        "6002707984",
+        "6002705421",
+        "6002637874",
+        "6002542882",
+        "6002443676",
+        "6002443309",
+        "6002442420",
+        "6002442338",
+        "6002442323",
+        "6002442083"
+      ],
+      "count": 25
+    },
+    {
+      "finding": "25 postings are dated within the last seven calendar days.",
+      "confidence": "Medium",
+      "ids": [
+        "6003322343",
+        "6002985313",
+        "6002820494",
+        "6002718685",
+        "6002718639",
+        "6002718616",
+        "6002718582",
+        "6002718465",
+        "6002718407",
+        "6002709254",
+        "6002709246",
+        "6002709028",
+        "6002708715",
+        "6002708624",
+        "6002708042",
+        "6002707984",
+        "6002705421",
+        "6002637874",
+        "6002542882",
+        "6002443676",
+        "6002443309",
+        "6002442420",
+        "6002442338",
+        "6002442323",
+        "6002442083"
+      ],
+      "count": 25
+    },
+    {
+      "finding": "Median annual pay is USD 109,000.00 using reported range midpoints. Only 3 comparable ranges are available.",
+      "confidence": "Low",
+      "ids": [
+        "6003322343",
+        "6002985313",
+        "6002637874"
+      ],
+      "count": 3
+    },
+    {
+      "finding": "3 postings include non-predicted pay.",
+      "confidence": "Low",
+      "ids": [
+        "6003322343",
+        "6002985313",
+        "6002637874"
+      ],
+      "count": 3
+    },
+    {
+      "finding": "Oracle accounts for 6 sampled postings.",
+      "confidence": "Low",
+      "ids": [
+        "6002718685",
+        "6002718639",
+        "6002718616",
+        "6002718582",
+        "6002718465",
+        "6002718407"
+      ],
+      "count": 6
+    },
+    {
+      "finding": "Deloitte accounts for 5 sampled postings.",
+      "confidence": "Low",
+      "ids": [
+        "6002709254",
+        "6002709246",
+        "6002709028",
+        "6002708715",
+        "6002708624"
+      ],
+      "count": 5
+    },
+    {
+      "finding": "NVIDIA accounts for 3 sampled postings.",
+      "confidence": "Low",
+      "ids": [
+        "6002443676",
+        "6002442420",
+        "6002442083"
+      ],
+      "count": 3
+    },
+    {
+      "finding": "2 postings mention Java.",
+      "confidence": "Low",
+      "ids": [
+        "6002708042",
+        "6002705421"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "1 posting mentions AWS.",
+      "confidence": "Low",
+      "ids": [
+        "6002708624"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Ai Software.",
+      "confidence": "Low",
+      "ids": [
+        "6002443676"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Angular.",
+      "confidence": "Low",
+      "ids": [
+        "6002705421"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Appian.",
+      "confidence": "Low",
+      "ids": [
+        "6002708715"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Distributed Systems.",
+      "confidence": "Low",
+      "ids": [
+        "6002707984"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Generative Ai.",
+      "confidence": "Low",
+      "ids": [
+        "6002443676"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Large Language Models.",
+      "confidence": "Low",
+      "ids": [
+        "6002443676"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Machine Learning.",
+      "confidence": "Low",
+      "ids": [
+        "6003322343"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "1 posting mentions Microservices.",
+      "confidence": "Low",
+      "ids": [
+        "6003322343"
+      ],
+      "count": 1
+    }
+  ],
+  "recommendations": {
+    "title": "Software Engineer",
+    "salary_band": null,
+    "skills": [
+      "Java",
+      "AWS",
+      "Ai Software",
+      "Angular",
+      "Appian"
+    ],
+    "advice": "Separate required skills from trainable skills."
+  },
+  "outlook": "Competitive",
+  "reason": "14 named employers appear in the sample. Differentiate the offer and publish pay.",
+  "metrics": {
+    "relevant": 25,
+    "recent": 25,
+    "dated": 25,
+    "employers": {
+      "Oracle": 6,
+      "Deloitte": 5,
+      "NVIDIA": 3,
+      "SynergisticIT": 1,
+      "Confidential": 1,
+      "Cirrus Logic": 1,
+      "Charles Schwab": 1,
+      "CrowdStrike": 1,
+      "Accenture": 1,
+      "Vay": 1
+    },
+    "employer_count": 14,
+    "skills": {
+      "Java": 2,
+      "AWS": 1,
+      "Ai Software": 1,
+      "Angular": 1,
+      "Appian": 1,
+      "Distributed Systems": 1,
+      "Generative Ai": 1,
+      "Large Language Models": 1,
+      "Machine Learning": 1,
+      "Microservices": 1
+    },
+    "disclosed": 3,
+    "coverage": 12.0,
+    "usable": 3,
+    "predicted": 22,
+    "currency": "USD",
+    "median": 109000.0,
+    "iqr": null
+  },
+  "notes": {
+    "as_of": "2026-12-14",
+    "raw": "Engineer in Texas",
+    "history": [
+      {
+        "questions": [
+          "What type of engineering specialty are you hiring for?",
+          "Which city in Texas is the position located in?"
+        ],
+        "answer": "We are hiring a Software Engineer in Austin, Texas, United States. Open to all seniority levels, with no specific work arrangement preference."
+      }
+    ],
+    "plan": {
+      "titles": [
+        "Software Engineer",
+        "Software Developer",
+        "Systems Engineer"
+      ],
+      "location": "Austin, Texas",
+      "country": "us",
+      "windows": [
+        30,
+        60,
+        90
+      ],
+      "target": 30,
+      "minimum": 20,
+      "call_cap": 3
+    },
+    "searches": [
+      {
+        "title": "Software Engineer",
+        "location": "Austin, Texas",
+        "country": "us",
+        "days": 30,
+        "pages": 1
+      }
+    ],
+    "counts": {
+      "api": 1,
+      "model": 11,
+      "retrieved": 50,
+      "duplicates": 0,
+      "invalid": 0,
+      "rejected": 25,
+      "unclassified": 0,
+      "analysed": 50,
+      "relevant": 25,
+      "retries": 0
+    },
+    "warnings": [],
+    "events": [
+      {
+        "node": "interpret",
+        "detail": "Started",
+        "ms": 0,
+        "api": 0,
+        "model": 0,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "interpret",
+        "detail": "Interpretation failed validation or provider unavailable. Retrying once.",
+        "ms": 1045,
+        "api": 0,
+        "model": 1,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "interpret",
+        "detail": "Finished",
+        "ms": 2119,
+        "api": 0,
+        "model": 2,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "interpret",
+        "detail": "Started",
+        "ms": 0,
+        "api": 0,
+        "model": 2,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "interpret",
+        "detail": "Finished",
+        "ms": 1090,
+        "api": 0,
+        "model": 3,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "plan",
+        "detail": "Started",
+        "ms": 0,
+        "api": 0,
+        "model": 3,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "plan",
+        "detail": "Plan • {'titles': ['Software Engineer', 'Software Developer', 'Systems Engineer'], 'location': 'Austin, Texas', 'country': 'us', 'windows': [30, 60, 90], 'target': 30, 'minimum': 20, 'call_cap': 3}",
+        "ms": 1095,
+        "api": 0,
+        "model": 4,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "plan",
+        "detail": "Finished",
+        "ms": 1095,
+        "api": 0,
+        "model": 4,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "fetch",
+        "detail": "Started",
+        "ms": 0,
+        "api": 0,
+        "model": 4,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "fetch",
+        "detail": "search_jobs • {'title': 'Software Engineer', 'location': 'Austin, Texas', 'country': 'us', 'days': 30, 'pages': 1}",
+        "ms": 1170,
+        "api": 0,
+        "model": 5,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "fetch",
+        "detail": "Adzuna • page 1",
+        "ms": 1512,
+        "api": 1,
+        "model": 5,
+        "retrieved": 0,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "fetch",
+        "detail": "50 unique candidates",
+        "ms": 3790,
+        "api": 1,
+        "model": 5,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "fetch",
+        "detail": "Finished",
+        "ms": 3790,
+        "api": 1,
+        "model": 5,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Started",
+        "ms": 0,
+        "api": 1,
+        "model": 5,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Batch 1 of 3 • 20 postings",
+        "ms": 0,
+        "api": 1,
+        "model": 5,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Batch analysis failed validation or provider unavailable. Retrying once.",
+        "ms": 2373,
+        "api": 1,
+        "model": 6,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 0,
+        "unclassified": 0,
+        "analysed": 0,
+        "relevant": 0,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Batch 2 of 3 • 20 postings",
+        "ms": 4772,
+        "api": 1,
+        "model": 7,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 8,
+        "unclassified": 0,
+        "analysed": 20,
+        "relevant": 12,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Batch analysis failed validation or provider unavailable. Retrying once.",
+        "ms": 6431,
+        "api": 1,
+        "model": 8,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 8,
+        "unclassified": 0,
+        "analysed": 20,
+        "relevant": 12,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Batch 3 of 3 • 10 postings",
+        "ms": 8676,
+        "api": 1,
+        "model": 9,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 21,
+        "unclassified": 0,
+        "analysed": 40,
+        "relevant": 19,
+        "retries": 0
+      },
+      {
+        "node": "analyse",
+        "detail": "Finished",
+        "ms": 10491,
+        "api": 1,
+        "model": 10,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 25,
+        "unclassified": 0,
+        "analysed": 50,
+        "relevant": 25,
+        "retries": 0
+      },
+      {
+        "node": "brief",
+        "detail": "Started",
+        "ms": 0,
+        "api": 1,
+        "model": 10,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 25,
+        "unclassified": 0,
+        "analysed": 50,
+        "relevant": 25,
+        "retries": 0
+      },
+      {
+        "node": "brief",
+        "detail": "Finished",
+        "ms": 862,
+        "api": 1,
+        "model": 11,
+        "retrieved": 50,
+        "duplicates": 0,
+        "invalid": 0,
+        "rejected": 25,
+        "unclassified": 0,
+        "analysed": 50,
+        "relevant": 25,
+        "retries": 0
+      }
+    ],
+    "approval": true,
+    "assumptions": [
+      "Sample of job ads, not total vacancies, candidate supply or time to hire.",
+      "Adzuna values assumed annual and in country currency unless explicitly marked. Hourly × 2,080, monthly × 12. No FX.",
+      "Only non-predicted complete ranges enter pay statistics. Middle 50% requires four usable ranges.",
+      "Skills use literal mentions in snippets. Missing dates do not count as recent.",
+      "Outlook uses employer demand only. Sparse or incomplete evidence defaults to Competitive.",
+      "Public copy omits ad excerpts. Source links may expire. Skill counts reflect the offline title filter."
+    ],
+    "source": "Adzuna",
+    "model": "gemini-3.5-flash-lite",
+    "postprocessing": "Offline refresh of the original evidence. Updated skill filtering, summary and pay labels. No new search."
+  },
+  "evidence": [
+    {
+      "id": "6003322343",
+      "title": "Junior Software Engineer (Microservices)/Junior Machine Learning Engineer – Remote",
+      "employer": "SynergisticIT",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-14",
+      "url": "https://www.adzuna.com/details/6003322343",
+      "salary_min": 82000.0,
+      "salary_max": 136000.0,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "reported",
+      "annual": 109000.0,
+      "skills": [
+        "Machine Learning",
+        "Microservices"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002985313",
+      "title": "Java Developer",
+      "employer": "Confidential",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002985313",
+      "salary_min": 135200.0,
+      "salary_max": 176800.0,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "reported",
+      "annual": 156000.0,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002820494",
+      "title": "AI Platform Engineer",
+      "employer": "Cirrus Logic",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002820494",
+      "salary_min": 115592.84,
+      "salary_max": 115592.84,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002718685",
+      "title": "Principal Application Software Engineer (IC4) - Clinical AI Product, Oracle Health",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718685",
+      "salary_min": 237171.16,
+      "salary_max": 237171.16,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002718639",
+      "title": "Manager, Platform Software Engineering",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718639",
+      "salary_min": 149598.66,
+      "salary_max": 149598.66,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Platform Software Engineering"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002718616",
+      "title": "Intern Conversion - Application Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718616",
+      "salary_min": 95813.2,
+      "salary_max": 95813.2,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002718582",
+      "title": "Intern Conversion - Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718582",
+      "salary_min": 91489.35,
+      "salary_max": 91489.35,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002718465",
+      "title": "Principal Core Infrastructure Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718465",
+      "salary_min": 224258.94,
+      "salary_max": 224258.94,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002718407",
+      "title": "Principal Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002718407",
+      "salary_min": 174305.61,
+      "salary_max": 174305.61,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002709254",
+      "title": "Appian Architect - Software Engineer",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002709254",
+      "salary_min": 165293.38,
+      "salary_max": 165293.38,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002709246",
+      "title": "Agentic Delivery Software Engineer III",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002709246",
+      "salary_min": 184997.84,
+      "salary_max": 184997.84,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002709028",
+      "title": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002709028",
+      "salary_min": 164500.33,
+      "salary_max": 164500.33,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002708715",
+      "title": "Lead Appian Software Engineer",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002708715",
+      "salary_min": 152206.42,
+      "salary_max": 152206.42,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Appian"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002708624",
+      "title": "Senior AWS Forward Deployed Engineer - GPS",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002708624",
+      "salary_min": 216957.86,
+      "salary_max": 216957.86,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "AWS"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002708042",
+      "title": "Sr. Java Developer",
+      "employer": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002708042",
+      "salary_min": 188075.89,
+      "salary_max": 188075.89,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Java"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002707984",
+      "title": "Sr. Software Engineer, MarTech (Remote)",
+      "employer": "CrowdStrike",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002707984",
+      "salary_min": 216680.78,
+      "salary_max": 216680.78,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Distributed Systems"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002705421",
+      "title": "Angular UI/Java Software Engineer 6501062",
+      "employer": "Accenture",
+      "location": "Tarrytown, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002705421",
+      "salary_min": 280786.28,
+      "salary_max": 280786.28,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Angular",
+        "Java"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002637874",
+      "title": "Senior Backend Engineer",
+      "employer": "Vay",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002637874",
+      "salary_min": 20800.0,
+      "salary_max": 20800.0,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "reported",
+      "annual": 20800.0,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002542882",
+      "title": "Associate Software Engineer",
+      "employer": "Fortive",
+      "location": "Balcones, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002542882",
+      "salary_min": 121083.08,
+      "salary_max": 121083.08,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002443676",
+      "title": "Solutions Architect, AI Software",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002443676",
+      "salary_min": 267110.22,
+      "salary_max": 267110.22,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Ai Software",
+        "Generative Ai",
+        "Large Language Models"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002443309",
+      "title": "Senior Platform Software Engineer",
+      "employer": "Oracle Corporation",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002443309",
+      "salary_min": 133983.81,
+      "salary_max": 133983.81,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002442420",
+      "title": "Senior Software Engineer, AI Compute Scheduling",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002442420",
+      "salary_min": 209600.44,
+      "salary_max": 209600.44,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002442338",
+      "title": "Edge & Enterprise System Solution Software Architect",
+      "employer": "AMD",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002442338",
+      "salary_min": 224601.83,
+      "salary_max": 224601.83,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    },
+    {
+      "id": "6002442323",
+      "title": "Production Solutions – Technical Pre-Sales Engineer",
+      "employer": "Advantest",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002442323",
+      "salary_min": 104997.74,
+      "salary_max": 104997.74,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [
+        "Software Solutions"
+      ],
+      "query": 1
+    },
+    {
+      "id": "6002442083",
+      "title": "Senior Compiler Engineer – GPU Compute",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "excerpt": "",
+      "date": "2026-12-13",
+      "url": "https://www.adzuna.com/details/6002442083",
+      "salary_min": 247359.06,
+      "salary_max": 247359.06,
+      "period": "annual",
+      "currency": "USD",
+      "pay_source": "predicted",
+      "annual": null,
+      "skills": [],
+      "query": 1
+    }
+  ]
+}

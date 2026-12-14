@@ -1,6 +1,6 @@
 # Verification record
 
-Local run on Windows with Python 3.11.9. **38 tests passed** using offline fixtures, injected model responses and HTTPX MockTransport. Direct dependency pins installed from local wheels. No paid API requests were made. The tests exercise behavior, not model accuracy.
+Local run on Windows with Python 3.11.9. **40 tests passed** using offline fixtures, injected model responses and HTTPX MockTransport. Direct dependency pins installed from local wheels. No paid API requests were made. The tests exercise behavior, not model accuracy.
 
 | Requirement | Implementation | Verification | Result | Remaining limitation |
 |---|---|---|---|---|
@@ -18,15 +18,15 @@ Local run on Windows with Python 3.11.9. **38 tests passed** using offline fixtu
 |Pay, median, IQR, coverage|evidence.normalize and report|Hourly, monthly, annual, missing, reversed, foreign, predicted, known quartiles|Pass|Market currency and annual default are assumptions|
 |Normalized skill counts|evidence.skill|Duplicate Postgres aliases and absent skill|Pass|Limited aliases and snippets|
 |Evidence, confidence and outlook|models.Brief and report|Invalid ID rejection, confidence rules and three outlooks|Pass|Heuristic thresholds|
-|Summary, recommendations, notes, JSON and Markdown|report, samples.py|Generate and inspect both fixture runs|Pass offline|Live recommendations unreviewed|
+|Summary, recommendations, notes, JSON and Markdown|report, samples.py|Generate and inspect both fixture runs|Pass offline|Live Austin pay sample has only three ranges|
 |Malformed output, failures and injection|graph.ask, providers.messages, evidence|Invalid output, disallowed tool payload and malicious excerpt tests|Pass for controls|No guarantee against semantic manipulation|
-|React dashboard|web.py, frontend/src|Static assets, NDJSON, approval, clarification, token replay rejection, cancellation, validation|Pass offline|Visual layout unverified|
+|React dashboard|web.py, frontend/src|Static assets, NDJSON, approval, clarification, token replay rejection, cancellation, validation|Pass offline|Desktop screenshots reviewed, mobile unverified|
 |Compiled React interactions|frontend/dist|Local DOM harness with demo API packets, clarification, skill drill-down and activity|Pass offline|No real network in harness|
 |Streamlit fallback|app.py|Streamlit AppTest, metrics and two download controls|Pass|No manual browser layout audit|
-|Setup, docs, secrets, CI|README, .gitignore, .github/workflows|Local Ruff, pytest, pip check and ignore check|Pass locally|Hosted CI not run|
-|Two sample runs|samples/demo and samples.py|Clear and paused, history, Markdown and JSON|Synthetic only|Run live capture before claiming live evidence|
-|One-page write-up|docs/WRITEUP.md|Reviewed sections|Draft complete|Personalize before sharing|
-|Public repository, walkthrough|Git history, docs/WALKTHROUGH.md|Local preparation|Pending|Owner publishes and records|
+|Setup, docs, secrets, CI|README, .gitignore, .github/workflows|Local Ruff, pytest, pip check and ignore check|Pass locally|See Actions for hosted status|
+|Two sample runs|samples/demo and samples.py|Clear and paused, history, Markdown and JSON|Two complete demo exports and a live Austin export|Bengaluru live overview only|
+|One-page write-up|docs/WRITEUP.md|Reviewed sections|Complete|Markdown pagination depends on renderer|
+|Public repository, walkthrough|Git history, docs/WALKTHROUGH.md|Local preparation|Pending|Recording is separate|
 |Optional deployment and memory|.streamlit/config.toml|Local app test|Local only|No hosted link, persistent preferences or fallback model|
 
 ## Live acceptance check

@@ -64,11 +64,13 @@ Skills use literal mentions in snippets. Missing dates do not count as recent.
 
 Outlook uses employer demand only. Sparse or incomplete evidence defaults to Competitive.
 
-{&\#x27;api&\#x27;: 0, &\#x27;model&\#x27;: 0, &\#x27;retrieved&\#x27;: 33, &\#x27;duplicates&\#x27;: 1, &\#x27;invalid&\#x27;: 0, &\#x27;rejected&\#x27;: 1, &\#x27;unclassified&\#x27;: 0, &\#x27;analysed&\#x27;: 32, &\#x27;relevant&\#x27;: 31, &\#x27;retries&\#x27;: 0}
+### Collection
 
-{&\#x27;titles&\#x27;: \[&\#x27;Software Engineer&\#x27;, &\#x27;Software Developer&\#x27;, &\#x27;Application Developer&\#x27;\], &\#x27;location&\#x27;: &\#x27;Austin&\#x27;, &\#x27;country&\#x27;: &\#x27;us&\#x27;, &\#x27;windows&\#x27;: \[30, 60, 90\], &\#x27;target&\#x27;: 30, &\#x27;minimum&\#x27;: 20, &\#x27;call\_cap&\#x27;: 3}
+Api 0 · Model 0 · Retrieved 33 · Duplicates 1 · Invalid 0 · Rejected 1 · Unclassified 0 · Analysed 32 · Relevant 31 · Retries 0
 
-\[{&\#x27;title&\#x27;: &\#x27;Software Engineer&\#x27;, &\#x27;location&\#x27;: &\#x27;Austin&\#x27;, &\#x27;country&\#x27;: &\#x27;us&\#x27;, &\#x27;days&\#x27;: 30, &\#x27;pages&\#x27;: 1}\]
+Planned titles · Software Engineer, Software Developer, Application Developer
+
+- Software Engineer in Austin · 30 days · up to 1 page(s)
 
 ## Evidence
 

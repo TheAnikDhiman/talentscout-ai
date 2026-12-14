@@ -65,7 +65,7 @@ def main():
     out = rebuild(data)
     notes = out["notes"]
     label = "ambiguous" if notes["history"] else "clear"
-    root = Path("samples") / ("live" if out["mode"] == "LIVE" else "demo-import") / label
+    root = Path("private") / ("live" if out["mode"] == "LIVE" else "demo-import") / label
     if root.exists() and any(root.iterdir()):
         raise SystemExit("Sample already exists. Existing files left unchanged.")
     root.mkdir(parents=True, exist_ok=True)

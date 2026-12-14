@@ -52,7 +52,7 @@ if __name__ == "__main__":
     try:
         generate(
             Live(Settings()) if args.live else Demo(),
-            Path("samples/live" if args.live else "samples/demo"),
+            Path("private/live" if args.live else "samples/demo"),
         )
     except Exception:
         raise SystemExit(

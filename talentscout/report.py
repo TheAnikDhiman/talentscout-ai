@@ -229,9 +229,16 @@ def markdown(b):
         lines.extend([md(" ".join(x["questions"])), md(x["answer"])])
     lines.extend(md(x) for x in notes["warnings"] + notes["assumptions"])
     lines += [
-        md(notes["counts"]),
-        md(notes["plan"]),
-        md(notes["searches"]),
+        "### Collection",
+        " · ".join(
+            f"{md(key.replace('_', ' ').capitalize())} {value}"
+            for key, value in notes["counts"].items()
+        ),
+        "Planned titles · " + md(", ".join(notes["plan"].get("titles", []))),
+        *[
+            f"- {md(q['title'])} in {md(q['location'])} · {q['days']} days · up to {q['pages']} page(s)"
+            for q in notes["searches"]
+        ],
         "## Evidence",
     ]
     for p in b["evidence"]:
