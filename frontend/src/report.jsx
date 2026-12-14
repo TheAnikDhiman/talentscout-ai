@@ -96,6 +96,7 @@ function Exports({ result }) {
     </div>
   );
 }
+const ads = (n) => (n === 1 ? "ad" : "ads");
 function Pay({ b }) {
   const { metrics: m, evidence } = b;
   const vals = evidence.filter((x) => x.annual != null).map((x) => x.annual);
@@ -119,9 +120,24 @@ function Pay({ b }) {
         <small>{m.currency} / year</small>
       </div>
       <div className="price">
-        {fmt(m.median)} <small>{vals.length ? "median" : ""}</small>
+        {fmt(m.median)}{" "}
+        <small>
+          {vals.length === 1
+            ? "single reported midpoint"
+            : vals.length
+              ? "median"
+              : ""}
+        </small>
       </div>
-      {vals.length > 0 && (
+      {vals.length < 4 && (
+        <p className="warn">
+          Insufficient pay evidence.{" "}
+          {vals.length === 1
+            ? "One posting cannot establish a market benchmark."
+            : "At least four comparable ranges are needed for a band."}
+        </p>
+      )}
+      {vals.length >= 4 && hi > lo && (
         <>
           <div
             className="hist"
@@ -141,7 +157,7 @@ function Pay({ b }) {
                 />
                 <em>
                   {fmt(lo + i * step)} –{" "}
-                  {fmt(Math.min(hi, lo + (i + 1) * step))} · {n} ads
+                  {fmt(Math.min(hi, lo + (i + 1) * step))} · {n} {ads(n)}
                 </em>
               </div>
             ))}
@@ -157,7 +173,8 @@ function Pay({ b }) {
         <b>{range ? range.map(fmt).join(" – ") : "Insufficient data"}</b>
       </div>
       <small>
-        {m.usable} comparable ranges · {m.predicted} predicted excluded
+        {m.usable} comparable {m.usable === 1 ? "range" : "ranges"} ·{" "}
+        {m.predicted} predicted excluded
       </small>
     </section>
   );
@@ -223,7 +240,7 @@ export function Overview({ result, explore }) {
             CalendarDays,
             "Last 7 days",
             m.recent,
-            "of " + m.dated + " dated ads",
+            "of " + m.dated + " dated " + ads(m.dated),
             { recent: true },
           ],
           [
@@ -237,7 +254,7 @@ export function Overview({ result, explore }) {
             Banknote,
             "Salary disclosure",
             m.coverage == null ? "—" : m.coverage + "%",
-            m.disclosed + " ads with pay",
+            m.disclosed + " " + ads(m.disclosed) + " with pay",
             { paid: true },
           ],
         ].map(([Icon, title, value, hint, filter], i) => (
@@ -304,7 +321,9 @@ export function Overview({ result, explore }) {
           <button key={i} onClick={() => explore({ finding: i })}>
             <span className={"tag " + v.confidence}>{v.confidence}</span>
             <span>{v.finding}</span>
-            <small>{v.count} ads</small>
+            <small>
+              {v.count} {ads(v.count)}
+            </small>
             <ChevronRight />
           </button>
         ))}

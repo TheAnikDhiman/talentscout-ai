@@ -4,6 +4,7 @@ from datetime import date
 from html import escape
 from statistics import median, quantiles
 
+from .evidence import is_skill, skill
 from .models import CURRENCIES, Brief, Insight, Posting, Recommendations
 
 
@@ -17,6 +18,15 @@ def confidence(n, total):
 
 def build_brief(s, demo, compose):
     posts = [Posting.model_validate(p) for p in s["rows"]]
+    for post in posts:
+        titles = [s["request"].get("role"), post.title, *s["plan"].get("titles", [])]
+        post.skills = sorted(
+            {
+                skill(x) if x.casefold() == "pyspark" else x
+                for x in post.skills
+                if is_skill(x, titles)
+            }
+        )
     n = len(posts)
     c = s["counts"]
     if not (
@@ -76,22 +86,37 @@ def build_brief(s, demo, compose):
             grade = "Low"
         insights.append(Insight(finding=finding, confidence=grade, count=len(ids), ids=ids))
 
-    add(f"The sample contains {n} relevant postings for {role} in {city}.", posts)
-    add(f"{len(recent)} postings are dated within the last seven calendar days.", recent)
+    def noun(k):
+        return "posting" if k == 1 else "postings"
+
+    add(f"The sample contains {n} relevant {noun(n)} for {role} in {city}.", posts)
+    add(
+        f"{len(recent)} {noun(len(recent))} {'is' if len(recent) == 1 else 'are'} dated within the last seven calendar days.",
+        recent,
+    )
     pay = (
         f"Median annual pay is {currency} {mid:,.2f} using reported range midpoints."
         if values
         else "No comparable reported annual pay is available."
     )
+    if len(values) == 1:
+        pay = f"One reported range has an annual midpoint of {currency} {mid:,.2f}. This is insufficient for a market benchmark."
+    elif 1 < len(values) < 4:
+        pay += f" Only {len(values)} comparable ranges are available."
     add(pay, paid)
-    add(f"{len(disclosed)} postings include non-predicted pay.", disclosed)
+    add(
+        f"{len(disclosed)} {noun(len(disclosed))} {'includes' if len(disclosed) == 1 else 'include'} non-predicted pay.",
+        disclosed,
+    )
     focus = {"pay": pay, "volume": insights[1].finding}
     for name, count in employers.most_common(3):
-        sentence = f"{name} accounts for {count} sampled postings."
+        sentence = f"{name} accounts for {count} sampled {noun(count)}."
         focus.setdefault("employers", sentence)
         add(sentence, [p for p in posts if p.employer == name])
     for name, count in top.items():
-        sentence = f"{count} postings mention {name}."
+        sentence = (
+            f"{count} {noun(count)} {'mentions' if count == 1 else 'mention'} {name}."
+        )
         focus.setdefault("skills", sentence)
         add(sentence, [p for p in posts if name in p.skills])
     summary = (

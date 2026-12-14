@@ -15,6 +15,7 @@ ALIASES = {
     "python": "Python",
     "powerbi": "Power BI",
     "aws": "AWS",
+    "pyspark": "PySpark",
     "sql": "SQL",
     "excel": "Excel",
     "k8s": "Kubernetes",
@@ -172,7 +173,17 @@ def prepare(rows, search, index, seen, counts, today):
     return candidates
 
 
-def apply_labels(posts, batch):
+def is_skill(value, titles):
+    key = " ".join(value.casefold().split())
+    if key in {" ".join(t.casefold().split()) for t in titles if t}:
+        return False
+    return not re.search(
+        r"\b(analyst|engineer|developer|scientist|manager|specialist|consultant|architect|administrator|designer|recruiter)s?$",
+        key,
+    )
+
+
+def apply_labels(posts, batch, titles=()):
     labels = {label.id: label for label in batch.rows}
     if len(labels) != len(batch.rows) or set(labels) != {p.id for p in posts}:
         raise ValueError("Mismatched IDs")
@@ -185,7 +196,8 @@ def apply_labels(posts, batch):
         skills = {
             skill(s)
             for s in label.skills
-            if re.search(r"(?<!\w)" + re.escape(s) + r"(?!\w)", text, re.IGNORECASE)
+            if is_skill(s, (*titles, p.title))
+            and re.search(r"(?<!\w)" + re.escape(s) + r"(?!\w)", text, re.IGNORECASE)
         }
         accepted.append(p.model_copy(update={"skills": sorted(skills)}))
     return accepted

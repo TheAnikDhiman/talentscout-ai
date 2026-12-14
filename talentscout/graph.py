@@ -246,7 +246,7 @@ def build_graph(provider, target=30):
             try:
                 accepted = ask(
                     lambda group=group, data=data: apply_labels(
-                        group, provider.structured(Batch, data)
+                        group, provider.structured(Batch, data), s["plan"]["titles"]
                     ),
                     "Batch analysis",
                 )
